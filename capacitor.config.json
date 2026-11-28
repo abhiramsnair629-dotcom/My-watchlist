@@ -1,0 +1,9 @@
+{
+  "appId": "com.mywatchlist.app",
+  "appName": "My Watchlist",
+  "webDir": "www",
+  "backgroundColor": "#0b0b0c",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
